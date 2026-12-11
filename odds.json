@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T03:52:17.262Z",
+  "updatedAt": "2026-12-11T06:20:14.452Z",
   "weekId": "week-of-2026-12-07",
   "bookmakers": [
     "draftkings",
@@ -16,63 +16,63 @@
           "name": "Andy Dalton",
           "team": "Atlanta Falcons",
           "odds": {
-            "draftkings": 1600,
-            "fanduel": 1400
+            "draftkings": 1500,
+            "fanduel": 1700
           }
         },
         {
           "name": "Austin Hooper",
           "team": "Atlanta Falcons",
           "odds": {
-            "draftkings": 2000,
-            "fanduel": 2200
+            "draftkings": 850,
+            "fanduel": 700
           }
         },
         {
           "name": "Beaux Collins",
           "team": "Atlanta Falcons",
           "odds": {
-            "draftkings": 2800,
-            "fanduel": 2200
+            "draftkings": 2200,
+            "fanduel": 1600
           }
         },
         {
           "name": "Bijan Robinson",
           "team": "Atlanta Falcons",
           "odds": {
-            "draftkings": -135,
-            "fanduel": -125
+            "draftkings": -125,
+            "fanduel": -105
           }
         },
         {
           "name": "Charlie Woerner",
           "team": "Atlanta Falcons",
           "odds": {
-            "draftkings": 1800,
-            "fanduel": 1300
+            "draftkings": 800,
+            "fanduel": 700
           }
         },
         {
           "name": "Chris Blair",
           "team": "Atlanta Falcons",
           "odds": {
-            "draftkings": 1700,
-            "fanduel": 1700
+            "draftkings": 1400,
+            "fanduel": 1600
           }
         },
         {
           "name": "Drake London",
           "team": "Atlanta Falcons",
           "odds": {
-            "draftkings": 295,
-            "fanduel": 300
+            "draftkings": 245,
+            "fanduel": 240
           }
         },
         {
           "name": "Jahan Dotson",
           "team": "Atlanta Falcons",
           "odds": {
-            "draftkings": 700,
+            "draftkings": 650,
             "fanduel": 650
           }
         },
@@ -80,14 +80,14 @@
           "name": "Jam Miller",
           "team": "Atlanta Falcons",
           "odds": {
-            "draftkings": 1500
+            "draftkings": 1600
           }
         },
         {
           "name": "Khalil Herbert",
           "team": "Atlanta Falcons",
           "odds": {
-            "draftkings": 1500,
+            "draftkings": 2200,
             "fanduel": 2200
           }
         },
@@ -95,47 +95,47 @@
           "name": "Kyle Pitts",
           "team": "Atlanta Falcons",
           "odds": {
-            "draftkings": 450,
-            "fanduel": 460
+            "draftkings": 475,
+            "fanduel": 480
           }
         },
         {
           "name": "Nick Muse",
           "team": "Atlanta Falcons",
           "odds": {
-            "draftkings": 6000,
-            "fanduel": 4000
+            "draftkings": 3000,
+            "fanduel": 1800
           }
         },
         {
           "name": "Olamide Zaccheaus",
           "team": "Atlanta Falcons",
           "odds": {
-            "draftkings": 1500,
-            "fanduel": 1700
+            "draftkings": 1300,
+            "fanduel": 1000
           }
         },
         {
           "name": "Zachariah Branch",
           "team": "Atlanta Falcons",
           "odds": {
-            "draftkings": 1100,
-            "fanduel": 1100
+            "draftkings": 1000,
+            "fanduel": 1000
           }
         },
         {
           "name": "Blake Whiteheart",
           "team": "Cleveland Browns",
           "odds": {
-            "draftkings": 1300,
-            "fanduel": 600
+            "draftkings": 800,
+            "fanduel": 650
           }
         },
         {
           "name": "Carsen Ryan",
           "team": "Cleveland Browns",
           "odds": {
-            "draftkings": 5000,
+            "draftkings": 4000,
             "fanduel": 3000
           }
         },
@@ -143,16 +143,24 @@
           "name": "Denzel Boston",
           "team": "Cleveland Browns",
           "odds": {
-            "draftkings": 340,
-            "fanduel": 330
+            "draftkings": 330,
+            "fanduel": 320
           }
         },
         {
           "name": "Dillon Bell",
           "team": "Cleveland Browns",
           "odds": {
-            "draftkings": 5500,
-            "fanduel": 1700
+            "draftkings": 2500,
+            "fanduel": 1600
+          }
+        },
+        {
+          "name": "Dylan Sampson",
+          "team": "Cleveland Browns",
+          "odds": {
+            "draftkings": 155,
+            "fanduel": 155
           }
         },
         {
@@ -167,8 +175,8 @@
           "name": "Isaiah Bond",
           "team": "Cleveland Browns",
           "odds": {
-            "draftkings": 2800,
-            "fanduel": 1400
+            "draftkings": 1700,
+            "fanduel": 1000
           }
         },
         {
@@ -176,45 +184,46 @@
           "team": "Cleveland Browns",
           "odds": {
             "draftkings": 650,
-            "fanduel": 600
+            "fanduel": 650
           }
         },
         {
           "name": "KC Concepcion",
           "team": "Cleveland Browns",
           "odds": {
-            "draftkings": 260,
-            "fanduel": 280
+            "draftkings": 265,
+            "fanduel": 270
           }
         },
         {
           "name": "Malachi Corley",
           "team": "Cleveland Browns",
           "odds": {
-            "draftkings": 1800,
-            "fanduel": 1200
+            "draftkings": 1400,
+            "fanduel": 1600
           }
         },
         {
-          "name": "Quinshon Judkins",
+          "name": "Raheim Sanders",
           "team": "Cleveland Browns",
           "odds": {
-            "draftkings": 115
+            "draftkings": 230,
+            "fanduel": 230
           }
         },
         {
           "name": "Shedeur Sanders",
           "team": "Cleveland Browns",
           "odds": {
-            "draftkings": 475,
-            "fanduel": 390
+            "draftkings": 380,
+            "fanduel": 380
           }
         },
         {
           "name": "Tylan Wallace",
           "team": "Cleveland Browns",
           "odds": {
-            "draftkings": 1600,
+            "draftkings": 1300,
             "fanduel": 1200
           }
         },
@@ -228,20 +237,20 @@
         }
       ],
       "lines": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "spread": {
           "home": {
             "line": -3,
-            "odds": -121
+            "odds": -119
           },
           "away": {
             "line": 3,
-            "odds": 101
+            "odds": -101
           }
         },
         "moneyline": {
-          "home": -178,
-          "away": 150
+          "home": -173,
+          "away": 146
         },
         "total": {
           "points": 35.5,
@@ -260,23 +269,23 @@
           "name": "Baker Mayfield",
           "team": "Tampa Bay Buccaneers",
           "odds": {
-            "draftkings": 650,
-            "fanduel": 600
+            "draftkings": 700,
+            "fanduel": 650
           }
         },
         {
           "name": "Bauer Sharp",
           "team": "Tampa Bay Buccaneers",
           "odds": {
-            "draftkings": 1100,
-            "fanduel": 1200
+            "draftkings": 1200,
+            "fanduel": 1300
           }
         },
         {
           "name": "Bucky Irving",
           "team": "Tampa Bay Buccaneers",
           "odds": {
-            "draftkings": -160,
+            "draftkings": -155,
             "fanduel": -160
           }
         },
@@ -284,16 +293,16 @@
           "name": "Cade Otton",
           "team": "Tampa Bay Buccaneers",
           "odds": {
-            "draftkings": 450,
-            "fanduel": 470
+            "draftkings": 475,
+            "fanduel": 460
           }
         },
         {
           "name": "Chris Godwin",
           "team": "Tampa Bay Buccaneers",
           "odds": {
-            "draftkings": 425,
-            "fanduel": 440
+            "draftkings": 450,
+            "fanduel": 430
           }
         },
         {
@@ -309,7 +318,7 @@
           "team": "Tampa Bay Buccaneers",
           "odds": {
             "draftkings": 700,
-            "fanduel": 750
+            "fanduel": 700
           }
         },
         {
@@ -324,7 +333,7 @@
           "name": "Kameron Johnson",
           "team": "Tampa Bay Buccaneers",
           "odds": {
-            "draftkings": 3500,
+            "draftkings": 3000,
             "fanduel": 4000
           }
         },
@@ -340,7 +349,7 @@
           "name": "Payne Durham",
           "team": "Tampa Bay Buccaneers",
           "odds": {
-            "draftkings": 2800,
+            "draftkings": 3000,
             "fanduel": 3500
           }
         },
@@ -348,32 +357,32 @@
           "name": "Sean Tucker",
           "team": "Tampa Bay Buccaneers",
           "odds": {
-            "draftkings": 700,
-            "fanduel": 650
+            "draftkings": 550,
+            "fanduel": 550
           }
         },
         {
           "name": "Ted Hurst III",
           "team": "Tampa Bay Buccaneers",
           "odds": {
-            "draftkings": 475,
-            "fanduel": 470
+            "draftkings": 425,
+            "fanduel": 460
           }
         },
         {
           "name": "Tez Johnson",
           "team": "Tampa Bay Buccaneers",
           "odds": {
-            "draftkings": 750,
-            "fanduel": 800
+            "draftkings": 900,
+            "fanduel": 900
           }
         },
         {
           "name": "Adam Randall",
           "team": "Baltimore Ravens",
           "odds": {
-            "draftkings": 1600,
-            "fanduel": 2200
+            "draftkings": 3500,
+            "fanduel": 2700
           }
         },
         {
@@ -397,7 +406,7 @@
           "team": "Baltimore Ravens",
           "odds": {
             "draftkings": 3500,
-            "fanduel": 4500
+            "fanduel": 4000
           }
         },
         {
@@ -413,7 +422,7 @@
           "team": "Baltimore Ravens",
           "odds": {
             "draftkings": 390,
-            "fanduel": 370
+            "fanduel": 380
           }
         },
         {
@@ -428,15 +437,15 @@
           "name": "Josh Cuevas",
           "team": "Baltimore Ravens",
           "odds": {
-            "draftkings": 700,
-            "fanduel": 650
+            "draftkings": 1000,
+            "fanduel": 800
           }
         },
         {
           "name": "Justice Hill",
           "team": "Baltimore Ravens",
           "odds": {
-            "draftkings": 285,
+            "draftkings": 295,
             "fanduel": 290
           }
         },
@@ -445,14 +454,14 @@
           "team": "Baltimore Ravens",
           "odds": {
             "draftkings": 400,
-            "fanduel": 410
+            "fanduel": 390
           }
         },
         {
           "name": "Nick Vannett",
           "team": "Baltimore Ravens",
           "odds": {
-            "draftkings": 3000,
+            "draftkings": 2800,
             "fanduel": 3000
           }
         },
@@ -460,8 +469,8 @@
           "name": "Rasheen Ali",
           "team": "Baltimore Ravens",
           "odds": {
-            "draftkings": 2500,
-            "fanduel": 2200
+            "draftkings": 3500,
+            "fanduel": 2700
           }
         },
         {
@@ -469,14 +478,14 @@
           "team": "Baltimore Ravens",
           "odds": {
             "draftkings": 500,
-            "fanduel": 500
+            "fanduel": 550
           }
         },
         {
           "name": "Zay Flowers",
           "team": "Baltimore Ravens",
           "odds": {
-            "draftkings": 180,
+            "draftkings": 175,
             "fanduel": 180
           }
         },
@@ -484,13 +493,13 @@
           "name": "Matthew Hibner",
           "team": null,
           "odds": {
-            "draftkings": 1300,
+            "draftkings": 1100,
             "fanduel": 1300
           }
         }
       ],
       "lines": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "spread": {
           "home": {
             "line": -2.5,
@@ -502,8 +511,8 @@
           }
         },
         "moneyline": {
-          "home": -139,
-          "away": 117
+          "home": -137,
+          "away": 116
         },
         "total": {
           "points": 43.5,
@@ -522,8 +531,8 @@
           "name": "Alvin Kamara",
           "team": "New Orleans Saints",
           "odds": {
-            "draftkings": 650,
-            "fanduel": 600
+            "draftkings": 600,
+            "fanduel": 550
           }
         },
         {
@@ -535,18 +544,11 @@
           }
         },
         {
-          "name": "Barion Brown",
-          "team": "New Orleans Saints",
-          "odds": {
-            "draftkings": 1700
-          }
-        },
-        {
           "name": "Bryce Lance",
           "team": "New Orleans Saints",
           "odds": {
-            "draftkings": 2200,
-            "fanduel": 1100
+            "draftkings": 1800,
+            "fanduel": 1400
           }
         },
         {
@@ -554,14 +556,7 @@
           "team": "New Orleans Saints",
           "odds": {
             "draftkings": 230,
-            "fanduel": 220
-          }
-        },
-        {
-          "name": "CJ Donaldson",
-          "team": "New Orleans Saints",
-          "odds": {
-            "draftkings": 2200
+            "fanduel": 210
           }
         },
         {
@@ -569,15 +564,15 @@
           "team": "New Orleans Saints",
           "odds": {
             "draftkings": 340,
-            "fanduel": 350
+            "fanduel": 340
           }
         },
         {
           "name": "Jordyn Tyson",
           "team": "New Orleans Saints",
           "odds": {
-            "draftkings": 360,
-            "fanduel": 310
+            "draftkings": 300,
+            "fanduel": 300
           }
         },
         {
@@ -585,7 +580,7 @@
           "team": "New Orleans Saints",
           "odds": {
             "draftkings": 550,
-            "fanduel": 500
+            "fanduel": 480
           }
         },
         {
@@ -601,14 +596,14 @@
           "team": "New Orleans Saints",
           "odds": {
             "draftkings": 2500,
-            "fanduel": 1900
+            "fanduel": 2000
           }
         },
         {
           "name": "Spencer Rattler",
           "team": "New Orleans Saints",
           "odds": {
-            "draftkings": 650,
+            "draftkings": 600,
             "fanduel": 650
           }
         },
@@ -616,23 +611,23 @@
           "name": "Travis Etienne Jr.",
           "team": "New Orleans Saints",
           "odds": {
-            "draftkings": 125,
-            "fanduel": 165
+            "draftkings": 160,
+            "fanduel": 160
           }
         },
         {
           "name": "Anthony Tyus III",
           "team": "Carolina Panthers",
           "odds": {
-            "draftkings": 2000,
-            "fanduel": 1400
+            "draftkings": 1600,
+            "fanduel": 1200
           }
         },
         {
           "name": "Bryce Young",
           "team": "Carolina Panthers",
           "odds": {
-            "draftkings": 650,
+            "draftkings": 750,
             "fanduel": 650
           }
         },
@@ -640,23 +635,23 @@
           "name": "Brycen Tremayne",
           "team": "Carolina Panthers",
           "odds": {
-            "draftkings": 1500,
-            "fanduel": 1400
+            "draftkings": 1700,
+            "fanduel": 1500
           }
         },
         {
           "name": "Chuba Hubbard",
           "team": "Carolina Panthers",
           "odds": {
-            "draftkings": -190,
-            "fanduel": -195
+            "draftkings": -180,
+            "fanduel": -190
           }
         },
         {
           "name": "Darren Waller",
           "team": "Carolina Panthers",
           "odds": {
-            "draftkings": 350,
+            "draftkings": 310,
             "fanduel": 320
           }
         },
@@ -672,15 +667,15 @@
           "name": "Ja'Tavion Sanders",
           "team": "Carolina Panthers",
           "odds": {
-            "draftkings": 4500,
-            "fanduel": 1400
+            "draftkings": 2200,
+            "fanduel": 1500
           }
         },
         {
           "name": "Jalen Coker",
           "team": "Carolina Panthers",
           "odds": {
-            "draftkings": 235,
+            "draftkings": 195,
             "fanduel": 200
           }
         },
@@ -688,7 +683,7 @@
           "name": "John Metchie III",
           "team": "Carolina Panthers",
           "odds": {
-            "draftkings": 700,
+            "draftkings": 650,
             "fanduel": 700
           }
         },
@@ -696,8 +691,8 @@
           "name": "Jonathon Brooks",
           "team": "Carolina Panthers",
           "odds": {
-            "draftkings": 650,
-            "fanduel": 460
+            "draftkings": 450,
+            "fanduel": 450
           }
         },
         {
@@ -712,15 +707,15 @@
           "name": "Tetairoa McMillan",
           "team": "Carolina Panthers",
           "odds": {
-            "draftkings": 120,
-            "fanduel": 135
+            "draftkings": 135,
+            "fanduel": 130
           }
         },
         {
           "name": "Tommy Tremble",
           "team": "Carolina Panthers",
           "odds": {
-            "draftkings": 390,
+            "draftkings": 330,
             "fanduel": 320
           }
         },
@@ -729,12 +724,12 @@
           "team": "Carolina Panthers",
           "odds": {
             "draftkings": 1400,
-            "fanduel": 1400
+            "fanduel": 1200
           }
         }
       ],
       "lines": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "spread": {
           "home": {
             "line": -5.5,
@@ -746,13 +741,13 @@
           }
         },
         "moneyline": {
-          "home": -246,
-          "away": 203
+          "home": -255,
+          "away": 210
         },
         "total": {
           "points": 45.5,
-          "overOdds": -113,
-          "underOdds": -106
+          "overOdds": -107,
+          "underOdds": -112
         }
       }
     },
@@ -767,7 +762,7 @@
           "team": "Chicago Bears",
           "odds": {
             "draftkings": 425,
-            "fanduel": 400
+            "fanduel": 420
           }
         },
         {
@@ -775,22 +770,22 @@
           "team": "Chicago Bears",
           "odds": {
             "draftkings": -150,
-            "fanduel": -155
+            "fanduel": -150
           }
         },
         {
           "name": "Jahdae Walker",
           "team": "Chicago Bears",
           "odds": {
-            "draftkings": 1500,
-            "fanduel": 2000
+            "draftkings": 1600,
+            "fanduel": 2200
           }
         },
         {
           "name": "Kalif Raymond",
           "team": "Chicago Bears",
           "odds": {
-            "draftkings": 370,
+            "draftkings": 400,
             "fanduel": 360
           }
         },
@@ -798,7 +793,7 @@
           "name": "Kyle Monangai",
           "team": "Chicago Bears",
           "odds": {
-            "draftkings": 100,
+            "draftkings": 105,
             "fanduel": 110
           }
         },
@@ -806,7 +801,7 @@
           "name": "Luther Burden III",
           "team": "Chicago Bears",
           "odds": {
-            "draftkings": 160,
+            "draftkings": 155,
             "fanduel": 155
           }
         },
@@ -814,8 +809,8 @@
           "name": "Rome Odunze",
           "team": "Chicago Bears",
           "odds": {
-            "draftkings": 160,
-            "fanduel": 145
+            "draftkings": 155,
+            "fanduel": 150
           }
         },
         {
@@ -823,7 +818,7 @@
           "team": "Chicago Bears",
           "odds": {
             "draftkings": 1700,
-            "fanduel": 1100
+            "fanduel": 1200
           }
         },
         {
@@ -831,22 +826,22 @@
           "team": "Chicago Bears",
           "odds": {
             "draftkings": 1000,
-            "fanduel": 1100
+            "fanduel": 1200
           }
         },
         {
           "name": "Sam Roush",
           "team": "Chicago Bears",
           "odds": {
-            "draftkings": 475,
-            "fanduel": 480
+            "draftkings": 500,
+            "fanduel": 490
           }
         },
         {
           "name": "Stephen Carlson",
           "team": "Chicago Bears",
           "odds": {
-            "draftkings": 550,
+            "draftkings": 500,
             "fanduel": 440
           }
         },
@@ -854,7 +849,7 @@
           "name": "Zavion Thomas",
           "team": "Chicago Bears",
           "odds": {
-            "draftkings": 500,
+            "draftkings": 550,
             "fanduel": 490
           }
         },
@@ -863,63 +858,55 @@
           "team": "Miami Dolphins",
           "odds": {
             "draftkings": 425,
-            "fanduel": 460
+            "fanduel": 430
           }
         },
         {
           "name": "Chris Bell",
           "team": "Miami Dolphins",
           "odds": {
-            "draftkings": 700,
-            "fanduel": 800
+            "draftkings": 650,
+            "fanduel": 750
           }
         },
         {
           "name": "DJ Herman",
           "team": "Miami Dolphins",
           "odds": {
-            "draftkings": 2800,
-            "fanduel": 3300
+            "draftkings": 2500,
+            "fanduel": 2700
           }
         },
         {
           "name": "Greg Dulcich",
           "team": "Miami Dolphins",
           "odds": {
-            "draftkings": 700,
-            "fanduel": 700
+            "draftkings": 650,
+            "fanduel": 650
           }
         },
         {
           "name": "Jalen Reagor",
           "team": "Miami Dolphins",
           "odds": {
-            "draftkings": 2800,
-            "fanduel": 1900
+            "draftkings": 2500,
+            "fanduel": 2200
           }
         },
         {
           "name": "Jalen Tolbert",
           "team": "Miami Dolphins",
           "odds": {
-            "draftkings": 1700,
-            "fanduel": 2500
-          }
-        },
-        {
-          "name": "Jared Wayne",
-          "team": "Miami Dolphins",
-          "odds": {
-            "draftkings": 2500,
-            "fanduel": 1900
+            "draftkings": 1800,
+            "fanduel": 1800
           }
         },
         {
           "name": "Jaylen Wright",
           "team": "Miami Dolphins",
           "odds": {
-            "draftkings": 150,
-            "fanduel": 145
+            "draftkings": 310,
+            "fanduel": 330
           }
         },
         {
@@ -927,15 +914,15 @@
           "team": "Miami Dolphins",
           "odds": {
             "draftkings": 3500,
-            "fanduel": 3000
+            "fanduel": 4500
           }
         },
         {
           "name": "Kaytron Allen",
           "team": "Miami Dolphins",
           "odds": {
-            "draftkings": 600,
-            "fanduel": 550
+            "draftkings": 390,
+            "fanduel": 330
           }
         },
         {
@@ -947,11 +934,11 @@
           }
         },
         {
-          "name": "Ollie Gordon II",
+          "name": "Malik Willis",
           "team": "Miami Dolphins",
           "odds": {
-            "draftkings": 135,
-            "fanduel": 145
+            "draftkings": 500,
+            "fanduel": 480
           }
         },
         {
@@ -959,12 +946,12 @@
           "team": "Miami Dolphins",
           "odds": {
             "draftkings": 1900,
-            "fanduel": 2200
+            "fanduel": 1900
           }
         }
       ],
       "lines": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "spread": {
           "home": {
             "line": 15.5,
@@ -976,8 +963,8 @@
           }
         },
         "moneyline": {
-          "home": 800,
-          "away": -1320
+          "home": 780,
+          "away": -1260
         },
         "total": {
           "points": 40.5,
@@ -996,8 +983,8 @@
           "name": "Andrew Armstrong",
           "team": "Kansas City Chiefs",
           "odds": {
-            "draftkings": 2800,
-            "fanduel": 4000
+            "draftkings": 2500,
+            "fanduel": 2500
           }
         },
         {
@@ -1012,16 +999,16 @@
           "name": "Emmett Johnson",
           "team": "Kansas City Chiefs",
           "odds": {
-            "draftkings": 475,
-            "fanduel": 470
+            "draftkings": 425,
+            "fanduel": 420
           }
         },
         {
           "name": "Jake Briningstool",
           "team": "Kansas City Chiefs",
           "odds": {
-            "draftkings": 1800,
-            "fanduel": 2000
+            "draftkings": 1700,
+            "fanduel": 1600
           }
         },
         {
@@ -1029,15 +1016,15 @@
           "team": "Kansas City Chiefs",
           "odds": {
             "draftkings": 3000,
-            "fanduel": 3500
+            "fanduel": 3000
           }
         },
         {
           "name": "John FitzPatrick",
           "team": "Kansas City Chiefs",
           "odds": {
-            "draftkings": 4500,
-            "fanduel": 6000
+            "draftkings": 5500,
+            "fanduel": 4500
           }
         },
         {
@@ -1052,7 +1039,7 @@
           "name": "Kenneth Walker III",
           "team": "Kansas City Chiefs",
           "odds": {
-            "draftkings": -180,
+            "draftkings": -190,
             "fanduel": -185
           }
         },
@@ -1068,7 +1055,7 @@
           "name": "Patrick Mahomes",
           "team": "Kansas City Chiefs",
           "odds": {
-            "draftkings": 500,
+            "draftkings": 550,
             "fanduel": 600
           }
         },
@@ -1076,16 +1063,16 @@
           "name": "Rashee Rice",
           "team": "Kansas City Chiefs",
           "odds": {
-            "draftkings": 230,
-            "fanduel": 220
+            "draftkings": 220,
+            "fanduel": 230
           }
         },
         {
           "name": "Travis Kelce",
           "team": "Kansas City Chiefs",
           "odds": {
-            "draftkings": 240,
-            "fanduel": 230
+            "draftkings": 225,
+            "fanduel": 220
           }
         },
         {
@@ -1093,14 +1080,14 @@
           "team": "Kansas City Chiefs",
           "odds": {
             "draftkings": 400,
-            "fanduel": 390
+            "fanduel": 440
           }
         },
         {
           "name": "Andrei Iosivas",
           "team": "Cincinnati Bengals",
           "odds": {
-            "draftkings": 550,
+            "draftkings": 500,
             "fanduel": 500
           }
         },
@@ -1108,39 +1095,39 @@
           "name": "Cam Grandy",
           "team": "Cincinnati Bengals",
           "odds": {
-            "draftkings": 2800,
-            "fanduel": 2700
+            "draftkings": 4500,
+            "fanduel": 4000
           }
         },
         {
           "name": "Chase Brown",
           "team": "Cincinnati Bengals",
           "odds": {
-            "draftkings": 190,
-            "fanduel": 195
+            "draftkings": 185,
+            "fanduel": 185
           }
         },
         {
           "name": "Colbie Young",
           "team": "Cincinnati Bengals",
           "odds": {
-            "draftkings": 1000,
-            "fanduel": 900
+            "draftkings": 850,
+            "fanduel": 1000
           }
         },
         {
           "name": "Dohnte Meyers",
           "team": "Cincinnati Bengals",
           "odds": {
-            "draftkings": 950,
-            "fanduel": 900
+            "draftkings": 1100,
+            "fanduel": 1000
           }
         },
         {
           "name": "Drew Sample",
           "team": "Cincinnati Bengals",
           "odds": {
-            "draftkings": 1200,
+            "draftkings": 1000,
             "fanduel": 1100
           }
         },
@@ -1148,7 +1135,7 @@
           "name": "Ja'Marr Chase",
           "team": "Cincinnati Bengals",
           "odds": {
-            "draftkings": -105,
+            "draftkings": 100,
             "fanduel": 105
           }
         },
@@ -1156,15 +1143,15 @@
           "name": "Jack Endries",
           "team": "Cincinnati Bengals",
           "odds": {
-            "draftkings": 700,
-            "fanduel": 550
+            "draftkings": 600,
+            "fanduel": 750
           }
         },
         {
           "name": "Joe Burrow",
           "team": "Cincinnati Bengals",
           "odds": {
-            "draftkings": 750,
+            "draftkings": 800,
             "fanduel": 750
           }
         },
@@ -1172,24 +1159,24 @@
           "name": "Mike Gesicki",
           "team": "Cincinnati Bengals",
           "odds": {
-            "draftkings": 400,
-            "fanduel": 390
+            "draftkings": 380,
+            "fanduel": 410
           }
         },
         {
           "name": "Mitchell Tinsley",
           "team": "Cincinnati Bengals",
           "odds": {
-            "draftkings": 2500,
-            "fanduel": 2700
+            "draftkings": 4000,
+            "fanduel": 4000
           }
         },
         {
           "name": "Samaje Perine",
           "team": "Cincinnati Bengals",
           "odds": {
-            "draftkings": 265,
-            "fanduel": 260
+            "draftkings": 255,
+            "fanduel": 270
           }
         },
         {
@@ -1205,12 +1192,12 @@
           "team": "Cincinnati Bengals",
           "odds": {
             "draftkings": 165,
-            "fanduel": 170
+            "fanduel": 175
           }
         }
       ],
       "lines": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "spread": {
           "home": {
             "line": 2.5,
@@ -1222,13 +1209,13 @@
           }
         },
         "moneyline": {
-          "home": 122,
-          "away": -144
+          "home": 124,
+          "away": -147
         },
         "total": {
           "points": 47.5,
-          "overOdds": 102,
-          "underOdds": -123
+          "overOdds": -109,
+          "underOdds": -109
         }
       }
     },
@@ -1242,15 +1229,15 @@
           "name": "Adam Prentice",
           "team": "Denver Broncos",
           "odds": {
-            "draftkings": 2000,
-            "fanduel": 1900
+            "draftkings": 2200,
+            "fanduel": 2200
           }
         },
         {
           "name": "Adam Trautman",
           "team": "Denver Broncos",
           "odds": {
-            "draftkings": 800,
+            "draftkings": 950,
             "fanduel": 900
           }
         },
@@ -1266,7 +1253,7 @@
           "name": "Courtland Sutton",
           "team": "Denver Broncos",
           "odds": {
-            "draftkings": 330,
+            "draftkings": 360,
             "fanduel": 350
           }
         },
@@ -1282,7 +1269,7 @@
           "name": "Evan Engram",
           "team": "Denver Broncos",
           "odds": {
-            "draftkings": 450,
+            "draftkings": 400,
             "fanduel": 410
           }
         },
@@ -1290,7 +1277,7 @@
           "name": "Jaylen Waddle",
           "team": "Denver Broncos",
           "odds": {
-            "draftkings": 280,
+            "draftkings": 265,
             "fanduel": 280
           }
         },
@@ -1298,16 +1285,8 @@
           "name": "Jonah Coleman",
           "team": "Denver Broncos",
           "odds": {
-            "draftkings": -130,
-            "fanduel": -135
-          }
-        },
-        {
-          "name": "Lil'Jordan Humphrey",
-          "team": "Denver Broncos",
-          "odds": {
-            "draftkings": 2800,
-            "fanduel": 2500
+            "draftkings": -135,
+            "fanduel": -130
           }
         },
         {
@@ -1322,7 +1301,7 @@
           "name": "Nate Adkins",
           "team": "Denver Broncos",
           "odds": {
-            "draftkings": 850,
+            "draftkings": 900,
             "fanduel": 800
           }
         },
@@ -1330,23 +1309,23 @@
           "name": "Pat Bryant",
           "team": "Denver Broncos",
           "odds": {
-            "draftkings": 400,
-            "fanduel": 370
+            "draftkings": 350,
+            "fanduel": 380
           }
         },
         {
           "name": "RJ Harvey",
           "team": "Denver Broncos",
           "odds": {
-            "draftkings": 350,
-            "fanduel": 330
+            "draftkings": 340,
+            "fanduel": 340
           }
         },
         {
           "name": "Troy Franklin",
           "team": "Denver Broncos",
           "odds": {
-            "draftkings": 1500,
+            "draftkings": 1400,
             "fanduel": 1300
           }
         },
@@ -1354,31 +1333,31 @@
           "name": "Tyler Badie",
           "team": "Denver Broncos",
           "odds": {
-            "draftkings": 1200,
-            "fanduel": 1500
+            "draftkings": 1500,
+            "fanduel": 1600
           }
         },
         {
           "name": "Adonai Mitchell",
           "team": "New York Jets",
           "odds": {
-            "draftkings": 360,
-            "fanduel": 380
+            "draftkings": 390,
+            "fanduel": 370
           }
         },
         {
           "name": "Andrew Beck",
           "team": "New York Jets",
           "odds": {
-            "draftkings": 1800,
-            "fanduel": 1700
+            "draftkings": 1600,
+            "fanduel": 1400
           }
         },
         {
           "name": "Braelon Allen",
           "team": "New York Jets",
           "odds": {
-            "draftkings": 200,
+            "draftkings": 195,
             "fanduel": 195
           }
         },
@@ -1386,7 +1365,7 @@
           "name": "Breece Hall",
           "team": "New York Jets",
           "odds": {
-            "draftkings": 145,
+            "draftkings": 135,
             "fanduel": 140
           }
         },
@@ -1394,7 +1373,7 @@
           "name": "Garrett Wilson",
           "team": "New York Jets",
           "odds": {
-            "draftkings": 215,
+            "draftkings": 210,
             "fanduel": 220
           }
         },
@@ -1402,15 +1381,15 @@
           "name": "Geno Smith",
           "team": "New York Jets",
           "odds": {
-            "draftkings": 850,
-            "fanduel": 1000
+            "draftkings": 1100,
+            "fanduel": 1100
           }
         },
         {
           "name": "Isaiah Davis",
           "team": "New York Jets",
           "odds": {
-            "draftkings": 1800,
+            "draftkings": 2200,
             "fanduel": 2500
           }
         },
@@ -1419,30 +1398,30 @@
           "team": "New York Jets",
           "odds": {
             "draftkings": 1100,
-            "fanduel": 1000
+            "fanduel": 1100
           }
         },
         {
           "name": "Jelani Woods",
           "team": "New York Jets",
           "odds": {
-            "draftkings": 2800,
-            "fanduel": 2000
+            "draftkings": 2500,
+            "fanduel": 1900
           }
         },
         {
           "name": "Jeremy Ruckert",
           "team": "New York Jets",
           "odds": {
-            "draftkings": 2800,
-            "fanduel": 2000
+            "draftkings": 2500,
+            "fanduel": 1900
           }
         },
         {
           "name": "Kenyon Sadiq",
           "team": "New York Jets",
           "odds": {
-            "draftkings": 550,
+            "draftkings": 600,
             "fanduel": 600
           }
         },
@@ -1450,7 +1429,7 @@
           "name": "Malik McClain",
           "team": "New York Jets",
           "odds": {
-            "draftkings": 3500,
+            "draftkings": 3000,
             "fanduel": 2700
           }
         },
@@ -1458,7 +1437,7 @@
           "name": "Mason Taylor",
           "team": "New York Jets",
           "odds": {
-            "draftkings": 475,
+            "draftkings": 600,
             "fanduel": 550
           }
         },
@@ -1466,34 +1445,41 @@
           "name": "Omar Cooper Jr.",
           "team": "New York Jets",
           "odds": {
-            "draftkings": 360,
-            "fanduel": 400
+            "draftkings": 380,
+            "fanduel": 390
           }
         },
         {
           "name": "Tim Patrick",
           "team": "New York Jets",
           "odds": {
-            "draftkings": 2200,
+            "draftkings": 3000,
             "fanduel": 2700
+          }
+        },
+        {
+          "name": "Lil'Jordan Humphrey",
+          "team": null,
+          "odds": {
+            "fanduel": 2500
           }
         }
       ],
       "lines": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "spread": {
           "home": {
             "line": 3,
-            "odds": -117
+            "odds": -114
           },
           "away": {
             "line": -3,
-            "odds": -102
+            "odds": -105
           }
         },
         "moneyline": {
-          "home": 129,
-          "away": -153
+          "home": 131,
+          "away": -156
         },
         "total": {
           "points": 42.5,
@@ -1513,23 +1499,23 @@
           "team": "Tennessee Titans",
           "odds": {
             "draftkings": 550,
-            "fanduel": 550
+            "fanduel": 600
           }
         },
         {
           "name": "Cam Ward",
           "team": "Tennessee Titans",
           "odds": {
-            "draftkings": 475,
-            "fanduel": 490
+            "draftkings": 500,
+            "fanduel": 480
           }
         },
         {
           "name": "Carnell Tate",
           "team": "Tennessee Titans",
           "odds": {
-            "draftkings": 145,
-            "fanduel": 145
+            "draftkings": 150,
+            "fanduel": 150
           }
         },
         {
@@ -1537,15 +1523,15 @@
           "team": "Tennessee Titans",
           "odds": {
             "draftkings": 700,
-            "fanduel": 650
+            "fanduel": 700
           }
         },
         {
           "name": "David Martin-Robinson",
           "team": "Tennessee Titans",
           "odds": {
-            "draftkings": 2200,
-            "fanduel": 1800
+            "draftkings": 2500,
+            "fanduel": 1900
           }
         },
         {
@@ -1553,7 +1539,7 @@
           "team": "Tennessee Titans",
           "odds": {
             "draftkings": 280,
-            "fanduel": 280
+            "fanduel": 290
           }
         },
         {
@@ -1561,15 +1547,15 @@
           "team": "Tennessee Titans",
           "odds": {
             "draftkings": 370,
-            "fanduel": 350
+            "fanduel": 360
           }
         },
         {
           "name": "Julius Chestnut",
           "team": "Tennessee Titans",
           "odds": {
-            "draftkings": 2800,
-            "fanduel": 2200
+            "draftkings": 2500,
+            "fanduel": 2500
           }
         },
         {
@@ -1577,7 +1563,7 @@
           "team": "Tennessee Titans",
           "odds": {
             "draftkings": 2000,
-            "fanduel": 1800
+            "fanduel": 1900
           }
         },
         {
@@ -1585,23 +1571,23 @@
           "team": "Tennessee Titans",
           "odds": {
             "draftkings": 1100,
-            "fanduel": 1200
+            "fanduel": 1300
           }
         },
         {
           "name": "Tony Pollard",
           "team": "Tennessee Titans",
           "odds": {
-            "draftkings": -145,
-            "fanduel": -140
+            "draftkings": -140,
+            "fanduel": -135
           }
         },
         {
           "name": "Xavier Restrepo",
           "team": "Tennessee Titans",
           "odds": {
-            "draftkings": 450,
-            "fanduel": 450
+            "draftkings": 500,
+            "fanduel": 440
           }
         },
         {
@@ -1609,7 +1595,7 @@
           "team": "Detroit Lions",
           "odds": {
             "draftkings": -140,
-            "fanduel": -140
+            "fanduel": -130
           }
         },
         {
@@ -1625,22 +1611,22 @@
           "team": "Detroit Lions",
           "odds": {
             "draftkings": 1800,
-            "fanduel": 1700
+            "fanduel": 1600
           }
         },
         {
           "name": "Isaac TeSlaa",
           "team": "Detroit Lions",
           "odds": {
-            "draftkings": 330,
-            "fanduel": 330
+            "draftkings": 360,
+            "fanduel": 360
           }
         },
         {
           "name": "Jahmyr Gibbs",
           "team": "Detroit Lions",
           "odds": {
-            "draftkings": -650,
+            "draftkings": -550,
             "fanduel": -600
           }
         },
@@ -1648,8 +1634,8 @@
           "name": "Jameson Williams",
           "team": "Detroit Lions",
           "odds": {
-            "draftkings": 140,
-            "fanduel": 140
+            "draftkings": 145,
+            "fanduel": 150
           }
         },
         {
@@ -1657,15 +1643,15 @@
           "team": "Detroit Lions",
           "odds": {
             "draftkings": 1100,
-            "fanduel": 1000
+            "fanduel": 950
           }
         },
         {
           "name": "Sam LaPorta",
           "team": "Detroit Lions",
           "odds": {
-            "draftkings": 175,
-            "fanduel": 170
+            "draftkings": 185,
+            "fanduel": 185
           }
         },
         {
@@ -1673,20 +1659,20 @@
           "team": "Detroit Lions",
           "odds": {
             "draftkings": 1700,
-            "fanduel": 1700
+            "fanduel": 1600
           }
         },
         {
           "name": "Tyler Conklin",
           "team": "Detroit Lions",
           "odds": {
-            "draftkings": 1100,
+            "draftkings": 1000,
             "fanduel": 1000
           }
         }
       ],
       "lines": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "spread": {
           "home": {
             "line": -9.5,
@@ -1698,13 +1684,13 @@
           }
         },
         "moneyline": {
-          "home": -541,
-          "away": 410
+          "home": -575,
+          "away": 431
         },
         "total": {
-          "points": 54.5,
-          "overOdds": -111,
-          "underOdds": -108
+          "points": 53.5,
+          "overOdds": -109,
+          "underOdds": -110
         }
       }
     },
@@ -1718,8 +1704,8 @@
           "name": "Brevin Jordan",
           "team": "Houston Texans",
           "odds": {
-            "draftkings": 2800,
-            "fanduel": 1800
+            "draftkings": 2500,
+            "fanduel": 1900
           }
         },
         {
@@ -1734,8 +1720,8 @@
           "name": "Cade Stover",
           "team": "Houston Texans",
           "odds": {
-            "draftkings": 2500,
-            "fanduel": 1800
+            "draftkings": 2200,
+            "fanduel": 1900
           }
         },
         {
@@ -1743,54 +1729,46 @@
           "team": "Houston Texans",
           "odds": {
             "draftkings": 370,
-            "fanduel": 330
+            "fanduel": 380
           }
         },
         {
           "name": "Emari Demercado",
           "team": "Houston Texans",
           "odds": {
-            "draftkings": 475,
-            "fanduel": 550
+            "draftkings": 650,
+            "fanduel": 600
           }
         },
         {
           "name": "Foster Moreau",
           "team": "Houston Texans",
           "odds": {
-            "draftkings": 600,
-            "fanduel": 600
-          }
-        },
-        {
-          "name": "Kayshon Boutte",
-          "team": "Houston Texans",
-          "odds": {
-            "draftkings": 360,
-            "fanduel": 330
+            "draftkings": 950,
+            "fanduel": 1000
           }
         },
         {
           "name": "Marlin Klein",
           "team": "Houston Texans",
           "odds": {
-            "draftkings": 700,
-            "fanduel": 600
+            "draftkings": 650,
+            "fanduel": 650
           }
         },
         {
           "name": "Marvin Harrison Jr.",
           "team": "Houston Texans",
           "odds": {
-            "draftkings": 295,
-            "fanduel": 280
+            "draftkings": 290,
+            "fanduel": 290
           }
         },
         {
           "name": "Nico Collins",
           "team": "Houston Texans",
           "odds": {
-            "draftkings": 130,
+            "draftkings": 120,
             "fanduel": 125
           }
         },
@@ -1799,7 +1777,7 @@
           "team": "Houston Texans",
           "odds": {
             "draftkings": 1600,
-            "fanduel": 2200
+            "fanduel": 2000
           }
         },
         {
@@ -1814,8 +1792,8 @@
           "name": "Woody Marks",
           "team": "Houston Texans",
           "odds": {
-            "draftkings": -105,
-            "fanduel": -105
+            "draftkings": 100,
+            "fanduel": 100
           }
         },
         {
@@ -1823,7 +1801,7 @@
           "team": "Houston Texans",
           "odds": {
             "draftkings": 275,
-            "fanduel": 270
+            "fanduel": 280
           }
         },
         {
@@ -1831,14 +1809,14 @@
           "team": "Washington Commanders",
           "odds": {
             "draftkings": 475,
-            "fanduel": 500
+            "fanduel": 550
           }
         },
         {
           "name": "Ben Sinnott",
           "team": "Washington Commanders",
           "odds": {
-            "draftkings": 1600,
+            "draftkings": 1700,
             "fanduel": 1400
           }
         },
@@ -1847,7 +1825,7 @@
           "team": "Washington Commanders",
           "odds": {
             "draftkings": 700,
-            "fanduel": 600
+            "fanduel": 650
           }
         },
         {
@@ -1855,7 +1833,7 @@
           "team": "Washington Commanders",
           "odds": {
             "draftkings": 300,
-            "fanduel": 280
+            "fanduel": 290
           }
         },
         {
@@ -1863,15 +1841,15 @@
           "team": "Washington Commanders",
           "odds": {
             "draftkings": 2500,
-            "fanduel": 2000
+            "fanduel": 2200
           }
         },
         {
           "name": "Dyami Brown",
           "team": "Washington Commanders",
           "odds": {
-            "draftkings": 700,
-            "fanduel": 800
+            "draftkings": 600,
+            "fanduel": 850
           }
         },
         {
@@ -1894,16 +1872,16 @@
           "name": "John Bates",
           "team": "Washington Commanders",
           "odds": {
-            "draftkings": 2000,
-            "fanduel": 2000
+            "draftkings": 2200,
+            "fanduel": 2200
           }
         },
         {
           "name": "Luke McCaffrey",
           "team": "Washington Commanders",
           "odds": {
-            "draftkings": 2200,
-            "fanduel": 1700
+            "draftkings": 2500,
+            "fanduel": 2000
           }
         },
         {
@@ -1918,37 +1896,37 @@
           "name": "Robert Henry Jr.",
           "team": "Washington Commanders",
           "odds": {
-            "draftkings": 2500,
-            "fanduel": 1700
+            "draftkings": 2200,
+            "fanduel": 2000
           }
         },
         {
           "name": "Stefon Diggs",
           "team": "Washington Commanders",
           "odds": {
-            "draftkings": 230,
-            "fanduel": 230
+            "draftkings": 235,
+            "fanduel": 240
           }
         },
         {
           "name": "Treylon Burks",
           "team": "Washington Commanders",
           "odds": {
-            "draftkings": 500,
-            "fanduel": 470
+            "draftkings": 450,
+            "fanduel": 490
           }
         },
         {
           "name": "Van Jefferson",
           "team": "Washington Commanders",
           "odds": {
-            "draftkings": 750,
-            "fanduel": 800
+            "draftkings": 850,
+            "fanduel": 1100
           }
         }
       ],
       "lines": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "spread": {
           "home": {
             "line": 3,
@@ -1960,7 +1938,7 @@
           }
         },
         "moneyline": {
-          "home": 132,
+          "home": 133,
           "away": -157
         },
         "total": {
@@ -1980,7 +1958,7 @@
           "name": "Anthony Gould",
           "team": "Indianapolis Colts",
           "odds": {
-            "draftkings": 550,
+            "draftkings": 600,
             "fanduel": 600
           }
         },
@@ -1988,23 +1966,23 @@
           "name": "Anthony Richardson",
           "team": "Indianapolis Colts",
           "odds": {
-            "draftkings": 220,
-            "fanduel": 230
+            "draftkings": 195,
+            "fanduel": 195
           }
         },
         {
           "name": "Ashton Dulin",
           "team": "Indianapolis Colts",
           "odds": {
-            "draftkings": 700,
-            "fanduel": 650
+            "draftkings": 650,
+            "fanduel": 700
           }
         },
         {
           "name": "Deion Burks",
           "team": "Indianapolis Colts",
           "odds": {
-            "draftkings": 700,
+            "draftkings": 750,
             "fanduel": 700
           }
         },
@@ -2012,24 +1990,24 @@
           "name": "DJ Giddens",
           "team": "Indianapolis Colts",
           "odds": {
-            "draftkings": 1000,
-            "fanduel": 1000
+            "draftkings": 1100,
+            "fanduel": 1600
           }
         },
         {
           "name": "Drew Ogletree",
           "team": "Indianapolis Colts",
           "odds": {
-            "draftkings": 1500,
-            "fanduel": 1300
+            "draftkings": 1600,
+            "fanduel": 1400
           }
         },
         {
           "name": "Jonathan Taylor",
           "team": "Indianapolis Colts",
           "odds": {
-            "draftkings": -150,
-            "fanduel": -150
+            "draftkings": -135,
+            "fanduel": -135
           }
         },
         {
@@ -2037,15 +2015,15 @@
           "team": "Indianapolis Colts",
           "odds": {
             "draftkings": 475,
-            "fanduel": 490
+            "fanduel": 500
           }
         },
         {
           "name": "Pharaoh Brown",
           "team": "Indianapolis Colts",
           "odds": {
-            "draftkings": 3000,
-            "fanduel": 2700
+            "draftkings": 3500,
+            "fanduel": 3000
           }
         },
         {
@@ -2057,26 +2035,11 @@
           }
         },
         {
-          "name": "Seth McGowan",
-          "team": "Indianapolis Colts",
-          "odds": {
-            "draftkings": 950,
-            "fanduel": 1000
-          }
-        },
-        {
           "name": "Tyler Warren",
           "team": "Indianapolis Colts",
           "odds": {
-            "draftkings": 285,
-            "fanduel": 280
-          }
-        },
-        {
-          "name": "Will Mallory",
-          "team": "Indianapolis Colts",
-          "odds": {
-            "draftkings": 3000
+            "draftkings": 290,
+            "fanduel": 290
           }
         },
         {
@@ -2084,14 +2047,14 @@
           "team": "Philadelphia Eagles",
           "odds": {
             "draftkings": 2200,
-            "fanduel": 1800
+            "fanduel": 2000
           }
         },
         {
           "name": "Darius Cooper",
           "team": "Philadelphia Eagles",
           "odds": {
-            "draftkings": 370,
+            "draftkings": 360,
             "fanduel": 340
           }
         },
@@ -2099,7 +2062,7 @@
           "name": "DeVonta Smith",
           "team": "Philadelphia Eagles",
           "odds": {
-            "draftkings": 140,
+            "draftkings": 130,
             "fanduel": 130
           }
         },
@@ -2107,8 +2070,8 @@
           "name": "Eli Stowers",
           "team": "Philadelphia Eagles",
           "odds": {
-            "draftkings": 800,
-            "fanduel": 750
+            "draftkings": 600,
+            "fanduel": 700
           }
         },
         {
@@ -2123,47 +2086,47 @@
           "name": "Grant Calcaterra",
           "team": "Philadelphia Eagles",
           "odds": {
-            "draftkings": 3000,
-            "fanduel": 2700
+            "draftkings": 4000,
+            "fanduel": 1500
           }
         },
         {
           "name": "Joe Milton",
           "team": "Philadelphia Eagles",
           "odds": {
-            "draftkings": 285,
-            "fanduel": 290
+            "draftkings": 280,
+            "fanduel": 280
           }
         },
         {
           "name": "Johnny Mundt",
           "team": "Philadelphia Eagles",
           "odds": {
-            "draftkings": 3500,
-            "fanduel": 2700
+            "draftkings": 3000,
+            "fanduel": 1500
           }
         },
         {
           "name": "Makai Lemon",
           "team": "Philadelphia Eagles",
           "odds": {
-            "draftkings": 300,
-            "fanduel": 290
+            "draftkings": 285,
+            "fanduel": 280
           }
         },
         {
           "name": "Saquon Barkley",
           "team": "Philadelphia Eagles",
           "odds": {
-            "draftkings": -105,
-            "fanduel": -110
+            "draftkings": -110,
+            "fanduel": -115
           }
         },
         {
           "name": "Will Shipley",
           "team": "Philadelphia Eagles",
           "odds": {
-            "draftkings": 650,
+            "draftkings": 600,
             "fanduel": 650
           }
         },
@@ -2172,30 +2135,30 @@
           "team": "Philadelphia Eagles",
           "odds": {
             "draftkings": 650,
-            "fanduel": 650
+            "fanduel": 700
           }
         }
       ],
       "lines": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "spread": {
           "home": {
-            "line": -2.5,
-            "odds": -107
+            "line": -3,
+            "odds": -102
           },
           "away": {
-            "line": 2.5,
-            "odds": -112
+            "line": 3,
+            "odds": -117
           }
         },
         "moneyline": {
-          "home": -138,
-          "away": 117
+          "home": -154,
+          "away": 130
         },
         "total": {
-          "points": 41.5,
-          "overOdds": -114,
-          "underOdds": -106
+          "points": 42.5,
+          "overOdds": -106,
+          "underOdds": -113
         }
       }
     },
@@ -2216,24 +2179,24 @@
           "name": "Charlie Kolar",
           "team": "Los Angeles Chargers",
           "odds": {
-            "draftkings": 950,
-            "fanduel": 950
+            "draftkings": 1000,
+            "fanduel": 750
           }
         },
         {
           "name": "David Njoku",
           "team": "Los Angeles Chargers",
           "odds": {
-            "draftkings": 290,
-            "fanduel": 290
+            "draftkings": 300,
+            "fanduel": 300
           }
         },
         {
           "name": "Derius Davis",
           "team": "Los Angeles Chargers",
           "odds": {
-            "draftkings": 2500,
-            "fanduel": 2700
+            "draftkings": 2200,
+            "fanduel": 2500
           }
         },
         {
@@ -2248,7 +2211,7 @@
           "name": "Justin Herbert",
           "team": "Los Angeles Chargers",
           "odds": {
-            "draftkings": 500,
+            "draftkings": 475,
             "fanduel": 500
           }
         },
@@ -2257,14 +2220,14 @@
           "team": "Los Angeles Chargers",
           "odds": {
             "draftkings": 2000,
-            "fanduel": 1800
+            "fanduel": 1400
           }
         },
         {
           "name": "Keaton Mitchell",
           "team": "Los Angeles Chargers",
           "odds": {
-            "draftkings": 450,
+            "draftkings": 500,
             "fanduel": 550
           }
         },
@@ -2272,15 +2235,15 @@
           "name": "Ladd McConkey",
           "team": "Los Angeles Chargers",
           "odds": {
-            "draftkings": 195,
-            "fanduel": 200
+            "draftkings": 200,
+            "fanduel": 210
           }
         },
         {
           "name": "Omarion Hampton",
           "team": "Los Angeles Chargers",
           "odds": {
-            "draftkings": 105,
+            "draftkings": 100,
             "fanduel": 105
           }
         },
@@ -2288,16 +2251,16 @@
           "name": "Oronde Gadsden II",
           "team": "Los Angeles Chargers",
           "odds": {
-            "draftkings": 1000,
-            "fanduel": 900
+            "draftkings": 850,
+            "fanduel": 750
           }
         },
         {
           "name": "Quentin Johnston",
           "team": "Los Angeles Chargers",
           "odds": {
-            "draftkings": 500,
-            "fanduel": 500
+            "draftkings": 400,
+            "fanduel": 390
           }
         },
         {
@@ -2305,7 +2268,7 @@
           "team": "Los Angeles Chargers",
           "odds": {
             "draftkings": 5000,
-            "fanduel": 4500
+            "fanduel": 4000
           }
         },
         {
@@ -2313,15 +2276,15 @@
           "team": "Los Angeles Chargers",
           "odds": {
             "draftkings": 2500,
-            "fanduel": 2700
+            "fanduel": 2500
           }
         },
         {
           "name": "Tre Harris",
           "team": "Los Angeles Chargers",
           "odds": {
-            "draftkings": 330,
-            "fanduel": 340
+            "draftkings": 340,
+            "fanduel": 360
           }
         },
         {
@@ -2336,7 +2299,7 @@
           "name": "Brock Bowers",
           "team": "Las Vegas Raiders",
           "odds": {
-            "draftkings": 125,
+            "draftkings": 130,
             "fanduel": 135
           }
         },
@@ -2344,7 +2307,7 @@
           "name": "Carter Runyon",
           "team": "Las Vegas Raiders",
           "odds": {
-            "draftkings": 1900,
+            "draftkings": 1800,
             "fanduel": 2200
           }
         },
@@ -2352,15 +2315,15 @@
           "name": "Connor Heyward",
           "team": "Las Vegas Raiders",
           "odds": {
-            "draftkings": 1300,
-            "fanduel": 1200
+            "draftkings": 1200,
+            "fanduel": 1300
           }
         },
         {
           "name": "Dareke Young",
           "team": "Las Vegas Raiders",
           "odds": {
-            "draftkings": 3000,
+            "draftkings": 2500,
             "fanduel": 3000
           }
         },
@@ -2368,7 +2331,7 @@
           "name": "Dont'e Thornton Jr.",
           "team": "Las Vegas Raiders",
           "odds": {
-            "draftkings": 3000,
+            "draftkings": 2500,
             "fanduel": 3000
           }
         },
@@ -2376,7 +2339,7 @@
           "name": "Dylan Laube",
           "team": "Las Vegas Raiders",
           "odds": {
-            "draftkings": 2000,
+            "draftkings": 1900,
             "fanduel": 2000
           }
         },
@@ -2384,7 +2347,7 @@
           "name": "Fernando Mendoza",
           "team": "Las Vegas Raiders",
           "odds": {
-            "draftkings": 360,
+            "draftkings": 350,
             "fanduel": 340
           }
         },
@@ -2392,7 +2355,7 @@
           "name": "Ian Thomas",
           "team": "Las Vegas Raiders",
           "odds": {
-            "draftkings": 2000,
+            "draftkings": 1700,
             "fanduel": 2200
           }
         },
@@ -2400,15 +2363,15 @@
           "name": "Jack Bech",
           "team": "Las Vegas Raiders",
           "odds": {
-            "draftkings": 475,
-            "fanduel": 500
+            "draftkings": 500,
+            "fanduel": 480
           }
         },
         {
           "name": "Jalen Nailor",
           "team": "Las Vegas Raiders",
           "odds": {
-            "draftkings": 600,
+            "draftkings": 550,
             "fanduel": 600
           }
         },
@@ -2416,7 +2379,7 @@
           "name": "Malik Benson",
           "team": "Las Vegas Raiders",
           "odds": {
-            "draftkings": 3000,
+            "draftkings": 3500,
             "fanduel": 3000
           }
         },
@@ -2424,15 +2387,15 @@
           "name": "Michael Mayer",
           "team": "Las Vegas Raiders",
           "odds": {
-            "draftkings": 340,
-            "fanduel": 370
+            "draftkings": 350,
+            "fanduel": 360
           }
         },
         {
           "name": "Mike Washington Jr.",
           "team": "Las Vegas Raiders",
           "odds": {
-            "draftkings": 290,
+            "draftkings": 285,
             "fanduel": 310
           }
         },
@@ -2440,26 +2403,26 @@
           "name": "Tre Tucker",
           "team": "Las Vegas Raiders",
           "odds": {
-            "draftkings": 280,
-            "fanduel": 290
+            "draftkings": 290,
+            "fanduel": 300
           }
         }
       ],
       "lines": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "spread": {
           "home": {
             "line": -3,
-            "odds": -102
+            "odds": -110
           },
           "away": {
             "line": 3,
-            "odds": -117
+            "odds": -109
           }
         },
         "moneyline": {
-          "home": -159,
-          "away": 134
+          "home": -172,
+          "away": 145
         },
         "total": {
           "points": 43.5,
@@ -2487,14 +2450,14 @@
           "team": "Los Angeles Rams",
           "odds": {
             "draftkings": 3000,
-            "fanduel": 2700
+            "fanduel": 2500
           }
         },
         {
           "name": "CJ Daniels",
           "team": "Los Angeles Rams",
           "odds": {
-            "draftkings": 1000,
+            "draftkings": 950,
             "fanduel": 950
           }
         },
@@ -2502,7 +2465,7 @@
           "name": "Colby Parkinson",
           "team": "Los Angeles Rams",
           "odds": {
-            "draftkings": 380,
+            "draftkings": 425,
             "fanduel": 440
           }
         },
@@ -2510,7 +2473,7 @@
           "name": "Jack Stoll",
           "team": "Los Angeles Rams",
           "odds": {
-            "draftkings": 4500,
+            "draftkings": 3500,
             "fanduel": 2700
           }
         },
@@ -2518,7 +2481,7 @@
           "name": "Konata Mumpfield",
           "team": "Los Angeles Rams",
           "odds": {
-            "draftkings": 340,
+            "draftkings": 330,
             "fanduel": 320
           }
         },
@@ -2534,7 +2497,7 @@
           "name": "Matthew Stafford",
           "team": "Los Angeles Rams",
           "odds": {
-            "draftkings": 1300,
+            "draftkings": 1600,
             "fanduel": 1800
           }
         },
@@ -2559,14 +2522,14 @@
           "team": "Los Angeles Rams",
           "odds": {
             "draftkings": 1000,
-            "fanduel": 850
+            "fanduel": 900
           }
         },
         {
           "name": "Tyler Higbee",
           "team": "Los Angeles Rams",
           "odds": {
-            "draftkings": 390,
+            "draftkings": 370,
             "fanduel": 380
           }
         },
@@ -2582,6 +2545,7 @@
           "name": "Brandin Cooks",
           "team": "San Francisco 49ers",
           "odds": {
+            "draftkings": 1300,
             "fanduel": 1000
           }
         },
@@ -2589,7 +2553,7 @@
           "name": "Brayden Willis",
           "team": "San Francisco 49ers",
           "odds": {
-            "draftkings": 5000,
+            "draftkings": 6500,
             "fanduel": 4500
           }
         },
@@ -2597,7 +2561,7 @@
           "name": "Brock Purdy",
           "team": "San Francisco 49ers",
           "odds": {
-            "draftkings": 475,
+            "draftkings": 450,
             "fanduel": 440
           }
         },
@@ -2605,7 +2569,7 @@
           "name": "Christian McCaffrey",
           "team": "San Francisco 49ers",
           "odds": {
-            "draftkings": -185,
+            "draftkings": -180,
             "fanduel": -185
           }
         },
@@ -2638,15 +2602,15 @@
           "team": "San Francisco 49ers",
           "odds": {
             "draftkings": 2000,
-            "fanduel": 2000
+            "fanduel": 1800
           }
         },
         {
           "name": "Jordan Watkins",
           "team": "San Francisco 49ers",
           "odds": {
-            "draftkings": 475,
-            "fanduel": 460
+            "draftkings": 500,
+            "fanduel": 470
           }
         },
         {
@@ -2661,7 +2625,7 @@
           "name": "Keenan Allen",
           "team": "San Francisco 49ers",
           "odds": {
-            "draftkings": 220,
+            "draftkings": 235,
             "fanduel": 240
           }
         },
@@ -2677,7 +2641,7 @@
           "name": "Luke Farrell",
           "team": "San Francisco 49ers",
           "odds": {
-            "draftkings": 900,
+            "draftkings": 1000,
             "fanduel": 1000
           }
         },
@@ -2685,7 +2649,7 @@
           "name": "Mike Evans",
           "team": "San Francisco 49ers",
           "odds": {
-            "draftkings": 135,
+            "draftkings": 145,
             "fanduel": 140
           }
         },
@@ -2693,26 +2657,26 @@
           "name": "James Jordan",
           "team": null,
           "odds": {
-            "draftkings": 3000,
-            "fanduel": 3300
+            "draftkings": 2200,
+            "fanduel": 3500
           }
         }
       ],
       "lines": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "spread": {
           "home": {
             "line": -5.5,
-            "odds": -113
+            "odds": -116
           },
           "away": {
             "line": 5.5,
-            "odds": -106
+            "odds": -103
           }
         },
         "moneyline": {
-          "home": -269,
-          "away": 221
+          "home": -267,
+          "away": 220
         },
         "total": {
           "points": 46.5,
@@ -2731,8 +2695,8 @@
           "name": "Cam Skattebo",
           "team": "New York Giants",
           "odds": {
-            "draftkings": 185,
-            "fanduel": 180
+            "draftkings": 205,
+            "fanduel": 200
           }
         },
         {
@@ -2740,22 +2704,22 @@
           "team": "New York Giants",
           "odds": {
             "draftkings": 4500,
-            "fanduel": 4000
+            "fanduel": 4500
           }
         },
         {
           "name": "Darnell Mooney",
           "team": "New York Giants",
           "odds": {
-            "draftkings": 900,
-            "fanduel": 750
+            "draftkings": 1000,
+            "fanduel": 900
           }
         },
         {
           "name": "Isaiah Likely",
           "team": "New York Giants",
           "odds": {
-            "draftkings": 290,
+            "draftkings": 320,
             "fanduel": 290
           }
         },
@@ -2763,7 +2727,7 @@
           "name": "J.J. McCarthy",
           "team": "New York Giants",
           "odds": {
-            "draftkings": 1000,
+            "draftkings": 1100,
             "fanduel": 1000
           }
         },
@@ -2771,7 +2735,7 @@
           "name": "Jalin Hyatt",
           "team": "New York Giants",
           "odds": {
-            "draftkings": 4000,
+            "draftkings": 5500,
             "fanduel": 5000
           }
         },
@@ -2779,7 +2743,7 @@
           "name": "Jameis Winston",
           "team": "New York Giants",
           "odds": {
-            "draftkings": 475,
+            "draftkings": 450,
             "fanduel": 450
           }
         },
@@ -2787,31 +2751,31 @@
           "name": "Malachi Fields",
           "team": "New York Giants",
           "odds": {
-            "draftkings": 500,
-            "fanduel": 490
+            "draftkings": 600,
+            "fanduel": 550
           }
         },
         {
           "name": "Malik Nabers",
           "team": "New York Giants",
           "odds": {
-            "draftkings": 290,
-            "fanduel": 280
+            "draftkings": 320,
+            "fanduel": 320
           }
         },
         {
           "name": "Patrick Ricard",
           "team": "New York Giants",
           "odds": {
-            "draftkings": 4500,
-            "fanduel": 4500
+            "draftkings": 6000,
+            "fanduel": 5000
           }
         },
         {
           "name": "Theo Johnson",
           "team": "New York Giants",
           "odds": {
-            "draftkings": 1600,
+            "draftkings": 2000,
             "fanduel": 1700
           }
         },
@@ -2819,7 +2783,7 @@
           "name": "Thomas Fidone",
           "team": "New York Giants",
           "odds": {
-            "draftkings": 1600,
+            "draftkings": 1900,
             "fanduel": 1700
           }
         },
@@ -2827,47 +2791,47 @@
           "name": "Tyrone Tracy Jr.",
           "team": "New York Giants",
           "odds": {
-            "draftkings": 550,
-            "fanduel": 600
+            "draftkings": 650,
+            "fanduel": 650
           }
         },
         {
           "name": "Xavier Gipson",
           "team": "New York Giants",
           "odds": {
-            "draftkings": 1400,
-            "fanduel": 1700
+            "draftkings": 1600,
+            "fanduel": 2200
           }
         },
         {
           "name": "AJ Barner",
           "team": "Seattle Seahawks",
           "odds": {
-            "draftkings": 220,
-            "fanduel": 175
+            "draftkings": 195,
+            "fanduel": 170
           }
         },
         {
           "name": "Brady Russell",
           "team": "Seattle Seahawks",
           "odds": {
-            "draftkings": 6500,
-            "fanduel": 5500
+            "draftkings": 7000,
+            "fanduel": 6500
           }
         },
         {
           "name": "Cooper Kupp",
           "team": "Seattle Seahawks",
           "odds": {
-            "draftkings": 425,
-            "fanduel": 440
+            "draftkings": 450,
+            "fanduel": 430
           }
         },
         {
           "name": "Emanuel Wilson",
           "team": "Seattle Seahawks",
           "odds": {
-            "draftkings": 475,
+            "draftkings": 600,
             "fanduel": 550
           }
         },
@@ -2875,7 +2839,7 @@
           "name": "Eric Saubert",
           "team": "Seattle Seahawks",
           "odds": {
-            "draftkings": 2000,
+            "draftkings": 1900,
             "fanduel": 2000
           }
         },
@@ -2883,7 +2847,8 @@
           "name": "Irv Charles",
           "team": "Seattle Seahawks",
           "odds": {
-            "draftkings": 6000
+            "draftkings": 6000,
+            "fanduel": 7500
           }
         },
         {
@@ -2891,7 +2856,7 @@
           "team": "Seattle Seahawks",
           "odds": {
             "draftkings": -120,
-            "fanduel": -115
+            "fanduel": -120
           }
         },
         {
@@ -2899,7 +2864,7 @@
           "team": "Seattle Seahawks",
           "odds": {
             "draftkings": 3000,
-            "fanduel": 3300
+            "fanduel": 3000
           }
         },
         {
@@ -2907,14 +2872,14 @@
           "team": "Seattle Seahawks",
           "odds": {
             "draftkings": 400,
-            "fanduel": 380
+            "fanduel": 370
           }
         },
         {
           "name": "Sam Darnold",
           "team": "Seattle Seahawks",
           "odds": {
-            "draftkings": 1100,
+            "draftkings": 1200,
             "fanduel": 1300
           }
         },
@@ -2923,14 +2888,14 @@
           "team": "Seattle Seahawks",
           "odds": {
             "draftkings": 1200,
-            "fanduel": 1100
+            "fanduel": 1200
           }
         },
         {
           "name": "Velus Jones Jr.",
           "team": "Seattle Seahawks",
           "odds": {
-            "draftkings": 1600,
+            "draftkings": 1300,
             "fanduel": 550
           }
         },
@@ -2938,8 +2903,8 @@
           "name": "Zach Charbonnet",
           "team": "Seattle Seahawks",
           "odds": {
-            "draftkings": -145,
-            "fanduel": -145
+            "draftkings": -160,
+            "fanduel": -150
           }
         },
         {
@@ -2947,30 +2912,30 @@
           "team": "Kansas City Chiefs",
           "odds": {
             "draftkings": 600,
-            "fanduel": 600
+            "fanduel": 650
           }
         }
       ],
       "lines": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "spread": {
           "home": {
-            "line": -7.5,
-            "odds": -104
+            "line": -8.5,
+            "odds": -105
           },
           "away": {
-            "line": 7.5,
-            "odds": -116
+            "line": 8.5,
+            "odds": -114
           }
         },
         "moneyline": {
-          "home": -362,
-          "away": 290
+          "home": -417,
+          "away": 328
         },
         "total": {
-          "points": 40.5,
-          "overOdds": -105,
-          "underOdds": -115
+          "points": 39.5,
+          "overOdds": -112,
+          "underOdds": -107
         }
       }
     },
@@ -2984,8 +2949,8 @@
           "name": "Dalton Kincaid",
           "team": "Buffalo Bills",
           "odds": {
-            "draftkings": 290,
-            "fanduel": 300
+            "draftkings": 275,
+            "fanduel": 310
           }
         },
         {
@@ -3000,15 +2965,15 @@
           "name": "DJ Moore",
           "team": "Buffalo Bills",
           "odds": {
-            "draftkings": 220,
-            "fanduel": 220
+            "draftkings": 210,
+            "fanduel": 230
           }
         },
         {
           "name": "Greg Dortch",
           "team": "Buffalo Bills",
           "odds": {
-            "draftkings": 2500,
+            "draftkings": 2200,
             "fanduel": 2700
           }
         },
@@ -3016,8 +2981,8 @@
           "name": "Jackson Hawes",
           "team": "Buffalo Bills",
           "odds": {
-            "draftkings": 1700,
-            "fanduel": 1700
+            "draftkings": 1500,
+            "fanduel": 1800
           }
         },
         {
@@ -3025,15 +2990,15 @@
           "team": "Buffalo Bills",
           "odds": {
             "draftkings": -145,
-            "fanduel": -145
+            "fanduel": -150
           }
         },
         {
           "name": "Josh Allen",
           "team": "Buffalo Bills",
           "odds": {
-            "draftkings": -145,
-            "fanduel": -145
+            "draftkings": -155,
+            "fanduel": -155
           }
         },
         {
@@ -3048,23 +3013,23 @@
           "name": "Keon Coleman",
           "team": "Buffalo Bills",
           "odds": {
-            "draftkings": 500,
-            "fanduel": 500
+            "draftkings": 550,
+            "fanduel": 550
           }
         },
         {
           "name": "Khalil Shakir",
           "team": "Buffalo Bills",
           "odds": {
-            "draftkings": 330,
-            "fanduel": 330
+            "draftkings": 275,
+            "fanduel": 340
           }
         },
         {
           "name": "Ray Davis",
           "team": "Buffalo Bills",
           "odds": {
-            "draftkings": 1700,
+            "draftkings": 1800,
             "fanduel": 2000
           }
         },
@@ -3072,7 +3037,7 @@
           "name": "Skyler Bell",
           "team": "Buffalo Bills",
           "odds": {
-            "draftkings": 1200,
+            "draftkings": 1100,
             "fanduel": 1100
           }
         },
@@ -3081,7 +3046,7 @@
           "team": "Buffalo Bills",
           "odds": {
             "draftkings": 550,
-            "fanduel": 600
+            "fanduel": 650
           }
         },
         {
@@ -3097,30 +3062,30 @@
           "team": "Green Bay Packers",
           "odds": {
             "draftkings": 850,
-            "fanduel": 900
+            "fanduel": 850
           }
         },
         {
           "name": "Chris Brooks",
           "team": "Green Bay Packers",
           "odds": {
-            "draftkings": 950,
-            "fanduel": 900
+            "draftkings": 750,
+            "fanduel": 950
           }
         },
         {
           "name": "Christian Watson",
           "team": "Green Bay Packers",
           "odds": {
-            "draftkings": 110,
-            "fanduel": 120
+            "draftkings": 115,
+            "fanduel": 115
           }
         },
         {
           "name": "J. Michael Sturdivant",
           "team": "Green Bay Packers",
           "odds": {
-            "draftkings": 2000,
+            "draftkings": 1800,
             "fanduel": 2000
           }
         },
@@ -3128,7 +3093,7 @@
           "name": "Jonnu Smith",
           "team": "Green Bay Packers",
           "odds": {
-            "draftkings": 2500,
+            "draftkings": 2800,
             "fanduel": 2700
           }
         },
@@ -3136,8 +3101,8 @@
           "name": "Jordan Love",
           "team": "Green Bay Packers",
           "odds": {
-            "draftkings": 950,
-            "fanduel": 1100
+            "draftkings": 1000,
+            "fanduel": 1000
           }
         },
         {
@@ -3152,7 +3117,7 @@
           "name": "Kaleb Johnson",
           "team": "Green Bay Packers",
           "odds": {
-            "draftkings": 800,
+            "draftkings": 700,
             "fanduel": 650
           }
         },
@@ -3160,7 +3125,7 @@
           "name": "Mark Redman",
           "team": "Green Bay Packers",
           "odds": {
-            "draftkings": 1800,
+            "draftkings": 1700,
             "fanduel": 1600
           }
         },
@@ -3169,14 +3134,14 @@
           "team": "Green Bay Packers",
           "odds": {
             "draftkings": 900,
-            "fanduel": 900
+            "fanduel": 950
           }
         },
         {
           "name": "Matthew Golden",
           "team": "Green Bay Packers",
           "odds": {
-            "draftkings": 110,
+            "draftkings": 105,
             "fanduel": 110
           }
         },
@@ -3184,8 +3149,8 @@
           "name": "Savion Williams",
           "team": "Green Bay Packers",
           "odds": {
-            "draftkings": 500,
-            "fanduel": 500
+            "draftkings": 425,
+            "fanduel": 490
           }
         },
         {
@@ -3200,13 +3165,13 @@
           "name": "Tucker Kraft",
           "team": "Green Bay Packers",
           "odds": {
-            "draftkings": 240,
-            "fanduel": 230
+            "draftkings": 230,
+            "fanduel": 220
           }
         }
       ],
       "lines": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "spread": {
           "home": {
             "line": 2.5,
@@ -3218,13 +3183,13 @@
           }
         },
         "moneyline": {
-          "home": 121,
-          "away": -143
+          "home": 122,
+          "away": -145
         },
         "total": {
-          "points": 49.5,
-          "overOdds": -114,
-          "underOdds": -106
+          "points": 50.5,
+          "overOdds": -115,
+          "underOdds": -105
         }
       }
     },
@@ -3238,8 +3203,8 @@
           "name": "Darnell Washington",
           "team": "Pittsburgh Steelers",
           "odds": {
-            "draftkings": 700,
-            "fanduel": 600
+            "draftkings": 750,
+            "fanduel": 650
           }
         },
         {
@@ -3247,15 +3212,15 @@
           "team": "Pittsburgh Steelers",
           "odds": {
             "draftkings": 380,
-            "fanduel": 330
+            "fanduel": 340
           }
         },
         {
           "name": "Eli Heidenreich",
           "team": "Pittsburgh Steelers",
           "odds": {
-            "draftkings": 3500,
-            "fanduel": 3300
+            "draftkings": 4000,
+            "fanduel": 6000
           }
         },
         {
@@ -3263,15 +3228,15 @@
           "team": "Pittsburgh Steelers",
           "odds": {
             "draftkings": 550,
-            "fanduel": 500
+            "fanduel": 550
           }
         },
         {
           "name": "Jaylen Warren",
           "team": "Pittsburgh Steelers",
           "odds": {
-            "draftkings": 150,
-            "fanduel": 160
+            "draftkings": 190,
+            "fanduel": 195
           }
         },
         {
@@ -3279,39 +3244,47 @@
           "team": "Pittsburgh Steelers",
           "odds": {
             "draftkings": 2200,
-            "fanduel": 3300
+            "fanduel": 6000
           }
         },
         {
           "name": "Mason Rudolph",
           "team": "Pittsburgh Steelers",
           "odds": {
-            "draftkings": 1200,
-            "fanduel": 1400
+            "draftkings": 1400,
+            "fanduel": 1600
           }
         },
         {
           "name": "Max Hurleman",
           "team": "Pittsburgh Steelers",
           "odds": {
-            "draftkings": 1100,
-            "fanduel": 950
+            "draftkings": 1000,
+            "fanduel": 1100
           }
         },
         {
           "name": "Michael Pittman Jr.",
           "team": "Pittsburgh Steelers",
           "odds": {
-            "draftkings": 750,
-            "fanduel": 750
+            "draftkings": 850,
+            "fanduel": 900
           }
         },
         {
           "name": "Pat Freiermuth",
           "team": "Pittsburgh Steelers",
           "odds": {
+            "draftkings": 500,
+            "fanduel": 500
+          }
+        },
+        {
+          "name": "Rico Dowdle",
+          "team": "Pittsburgh Steelers",
+          "odds": {
             "draftkings": 450,
-            "fanduel": 480
+            "fanduel": 460
           }
         },
         {
@@ -3319,7 +3292,7 @@
           "team": "Pittsburgh Steelers",
           "odds": {
             "draftkings": 4000,
-            "fanduel": 4000
+            "fanduel": 4500
           }
         },
         {
@@ -3327,23 +3300,31 @@
           "team": "Pittsburgh Steelers",
           "odds": {
             "draftkings": 3000,
-            "fanduel": 2700
+            "fanduel": 3300
           }
         },
         {
           "name": "Roman Wilson",
           "team": "Pittsburgh Steelers",
           "odds": {
-            "draftkings": 1400,
-            "fanduel": 1400
+            "draftkings": 1300,
+            "fanduel": 1600
+          }
+        },
+        {
+          "name": "Bhayshul Tuten",
+          "team": "Jacksonville Jaguars",
+          "odds": {
+            "draftkings": 125,
+            "fanduel": 130
           }
         },
         {
           "name": "Brenton Strange",
           "team": "Jacksonville Jaguars",
           "odds": {
-            "draftkings": 275,
-            "fanduel": 290
+            "draftkings": 290,
+            "fanduel": 320
           }
         },
         {
@@ -3351,7 +3332,7 @@
           "team": "Jacksonville Jaguars",
           "odds": {
             "draftkings": 500,
-            "fanduel": 490
+            "fanduel": 500
           }
         },
         {
@@ -3359,23 +3340,23 @@
           "team": "Jacksonville Jaguars",
           "odds": {
             "draftkings": 1500,
-            "fanduel": 1400
+            "fanduel": 1500
           }
         },
         {
           "name": "Jakobi Meyers",
           "team": "Jacksonville Jaguars",
           "odds": {
-            "draftkings": 210,
-            "fanduel": 160
+            "draftkings": 165,
+            "fanduel": 155
           }
         },
         {
           "name": "Josh Cameron",
           "team": "Jacksonville Jaguars",
           "odds": {
-            "draftkings": 320,
-            "fanduel": 300
+            "draftkings": 330,
+            "fanduel": 310
           }
         },
         {
@@ -3383,7 +3364,15 @@
           "team": "Jacksonville Jaguars",
           "odds": {
             "draftkings": 600,
-            "fanduel": 450
+            "fanduel": 700
+          }
+        },
+        {
+          "name": "Parker Washington",
+          "team": "Jacksonville Jaguars",
+          "odds": {
+            "draftkings": 160,
+            "fanduel": 155
           }
         },
         {
@@ -3391,15 +3380,15 @@
           "team": "Jacksonville Jaguars",
           "odds": {
             "draftkings": 1400,
-            "fanduel": 1000
+            "fanduel": 1300
           }
         },
         {
           "name": "Tanner Koziol",
           "team": "Jacksonville Jaguars",
           "odds": {
-            "draftkings": 1900,
-            "fanduel": 1000
+            "draftkings": 1600,
+            "fanduel": 1300
           }
         },
         {
@@ -3414,13 +3403,13 @@
           "name": "Trevor Lawrence",
           "team": "Jacksonville Jaguars",
           "odds": {
-            "draftkings": 550,
-            "fanduel": 460
+            "draftkings": 450,
+            "fanduel": 480
           }
         }
       ],
       "lines": {
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "spread": {
           "home": {
             "line": -6.5,
@@ -3432,8 +3421,8 @@
           }
         },
         "moneyline": {
-          "home": -299,
-          "away": 244
+          "home": -305,
+          "away": 248
         },
         "total": {
           "points": 38.5,
