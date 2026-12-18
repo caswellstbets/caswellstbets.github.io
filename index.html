@@ -341,6 +341,19 @@
   .berk-score th { color: #666; font-weight: 600; }
   @media (max-width: 480px) { .berk-score-cols { grid-template-columns: 1fr; } }
   .berk-today-sub { color: #777; font-size: 0.85em; margin-left: 1.6em; }
+  .poll-section { margin-bottom: 26px; padding-bottom: 18px; border-bottom: 1px solid var(--border); }
+  .poll-scroll { overflow-x: auto; margin-top: 8px; }
+  .poll-table { width: 100%; border-collapse: collapse; font-size: 0.85em; }
+  .poll-table th, .poll-table td { border-bottom: 1px solid #eee; padding: 6px 1px; text-align: center; min-width: 32px; }
+  .poll-table th { font-size: 0.78em; font-weight: 600; line-height: 1.25; vertical-align: bottom; }
+  .poll-table th:first-child, .poll-table td:first-child {
+    text-align: left; position: sticky; left: 0; background: #fff; width: 82px; min-width: 82px; max-width: 92px; overflow-wrap: anywhere; padding-right: 4px;
+  }
+  .poll-table td:first-child select { width: 100%; max-width: 86px; min-width: 0; padding: 6px 2px; font-size: 1em; }
+  .poll-table input[type="checkbox"] { width: 18px; height: 18px; margin: 0; accent-color: var(--green); }
+  .poll-table .poll-new td { background: #f4faf4; }
+  .poll-table tfoot td { font-weight: 700; border-bottom: none; }
+  .poll-actions { margin-top: 8px; }
   .footer-note {
     margin-top: 30px;
     padding-top: 14px;
@@ -376,7 +389,7 @@
   import { initializeApp } from "https://www.gstatic.com/firebasejs/10.13.1/firebase-app.js";
   import {
     getFirestore, doc, collection, onSnapshot, serverTimestamp,
-    writeBatch, addDoc, query, orderBy,
+    writeBatch, addDoc, setDoc, query, orderBy,
   } from "https://www.gstatic.com/firebasejs/10.13.1/firebase-firestore.js";
 
   // ---- REPLACE with your Firebase project's web config ----
@@ -447,6 +460,17 @@
           cb(locks);
         }, (err) => console.error(err));
       },
+      // setDoc on an existing response counts as an update, which the rules deny.
+      async addPollResponse(pollId, teamSlug, data) {
+        await setDoc(doc(db, "polls", pollId, "responses", teamSlug), { ...data, timestamp: serverTimestamp() });
+      },
+      subscribePoll(pollId, cb, onError) {
+        return onSnapshot(collection(db, "polls", pollId, "responses"), (snap) => {
+          const responses = {};
+          snap.forEach((d) => { responses[d.id] = d.data(); });
+          cb(responses);
+        }, onError);
+      },
       async addNote(weekId, note) {
         await addDoc(collection(db, "otherEntries", weekId, "notes"), { ...note, timestamp: serverTimestamp() });
       },
@@ -497,6 +521,15 @@
         fire();
       },
       subscribeNotes: (weekId, cb) => listen(() => cb(readArr(notesKey(weekId)))),
+      async addPollResponse(pollId, teamSlug, data) {
+        const key = `td-parlay-local-poll:${pollId}`;
+        const responses = readObj(key);
+        if (responses[teamSlug]) throw new Error("team already answered");
+        responses[teamSlug] = { ...data, timestamp: new Date().toISOString() };
+        localStorage.setItem(key, JSON.stringify(responses));
+        fire();
+      },
+      subscribePoll: (pollId, cb) => listen(() => cb(readObj(`td-parlay-local-poll:${pollId}`))),
     };
   }
 
@@ -1195,6 +1228,92 @@
   function subscribeToPicks(weekId) {
     store.subscribeEntries(weekId, (entries) => { state.entries = entries; renderMatchups(); });
     store.subscribeTeamLocks(weekId, (locks) => { state.teamLocks = locks; renderMatchups(); });
+  }
+
+  // ---------------------------------------------------------------------
+  // Poker night poll. One create-only response per fantasy team.
+  // ---------------------------------------------------------------------
+
+  const POLL_ID = "poker-2026-12";
+  const POLL_OPTIONS = [
+    { id: "sat19-afternoon", day: "Sat", date: "19", time: "aft", label: "Saturday 19th afternoon" },
+    { id: "sun20-after-game", day: "Sun", date: "20", time: "post game", label: "Sunday 20th after Panthers (1pm game)" },
+    { id: "sat26-midday", day: "Sat", date: "26", time: "mid day", label: "Saturday 26th mid day" },
+    { id: "sat26-evening", day: "Sat", date: "26", time: "eve", label: "Saturday 26th evening" },
+    { id: "sun27-after-church", day: "Sun", date: "27", time: "church", label: "Sunday 27th after church" },
+    { id: "sun27-evening", day: "Sun", date: "27", time: "eve", label: "Sunday 27th evening" },
+  ];
+  let pollResponses = {};
+
+  function pollCell(checked, label) {
+    return `<td><input type="checkbox" disabled ${checked ? "checked" : ""} aria-label="${escapeHtml(label)}"></td>`;
+  }
+
+  function renderPollResponses() {
+    const rows = Object.values(pollResponses);
+    document.getElementById("poll-rows").innerHTML = rows
+      .sort((a, b) => a.fantasyTeam.localeCompare(b.fantasyTeam))
+      .map((r) => `<tr><td>${escapeHtml(r.fantasyTeam)}</td>` +
+        POLL_OPTIONS.map((o) => pollCell(r.times.includes(o.id), `${r.fantasyTeam}: ${o.label}`)).join("") +
+        pollCell(r.plusOne, `${r.fantasyTeam}: bringing a plus one`) + `</tr>`)
+      .join("");
+
+    // Headcount per time, counting each +1 as an extra person.
+    document.getElementById("poll-foot").innerHTML = `<tr><td>Total</td>` +
+      POLL_OPTIONS.map((o) => `<td>${rows.reduce((n, r) => n + (r.times.includes(o.id) ? (r.plusOne ? 2 : 1) : 0), 0)}</td>`).join("") +
+      `<td></td></tr>`;
+
+    // Teams that already answered can't be picked again.
+    for (const opt of document.querySelectorAll("#poll-team option[value]:not([value=''])")) {
+      opt.disabled = slugify(opt.value) in pollResponses;
+      if (opt.disabled && opt.selected) document.getElementById("poll-team").value = "";
+    }
+  }
+
+  function initPoll() {
+    document.getElementById("poll-head").innerHTML = `<tr><th>Team</th>` +
+      POLL_OPTIONS.map((o) => `<th title="${escapeHtml(o.label)}">${o.day}<br>${o.date}<br>${o.time}</th>`).join("") +
+      `<th title="Bringing a plus one">+1</th></tr>`;
+    document.getElementById("poll-new").innerHTML =
+      `<td><select id="poll-team" aria-label="Your fantasy team"><option value="">Team…</option></select></td>` +
+      POLL_OPTIONS.map((o) => `<td><input type="checkbox" name="poll-time" value="${o.id}" aria-label="${escapeHtml(o.label)}"></td>`).join("") +
+      `<td><input type="checkbox" id="poll-plus-one" aria-label="Bringing a plus one"></td>`;
+
+    const btn = document.getElementById("poll-submit");
+    const status = document.getElementById("poll-status");
+    store.subscribePoll(POLL_ID, (responses) => { pollResponses = responses; renderPollResponses(); }, (err) => {
+      console.error(err);
+      btn.disabled = true;
+      status.textContent = "The poll isn't available right now.";
+    });
+
+    btn.addEventListener("click", async () => {
+      const fantasyTeam = document.getElementById("poll-team").value;
+      const checked = Array.from(document.querySelectorAll('input[name="poll-time"]:checked'));
+      status.textContent = "";
+      if (!fantasyTeam) { status.textContent = "Choose your team first."; return; }
+      if (!checked.length) { status.textContent = "Check at least one time."; return; }
+      btn.disabled = true;
+      try {
+        await store.addPollResponse(POLL_ID, slugify(fantasyTeam), {
+          fantasyTeam,
+          times: checked.map((c) => c.value),
+          plusOne: document.getElementById("poll-plus-one").checked,
+        });
+        for (const c of document.querySelectorAll("#poll-new input")) c.checked = false;
+        document.getElementById("poll-team").value = "";
+      } catch (err) {
+        console.error(err);
+        status.textContent = "Couldn't save. Your team may have already answered.";
+      }
+      btn.disabled = false;
+    });
+  }
+
+  function renderPollTeamOptions() {
+    document.getElementById("poll-team").innerHTML = `<option value="">Team…</option>` +
+      state.fantasyTeams.map((t) => `<option value="${escapeHtml(t)}">${escapeHtml(t)}</option>`).join("");
+    renderPollResponses();
   }
 
   // ---------------------------------------------------------------------
@@ -2211,6 +2330,7 @@
     setInterval(updateRefreshButtonUI, 60000);
 
     wireNoteForm();
+    initPoll();
     loadHoldings();
     loadBerkPicks();
     setInterval(loadBerkPicks, 60000);
@@ -2224,6 +2344,7 @@
     renderOddsMeta();
     renderMatchups();
     renderNoteTeamOptions();
+    renderPollTeamOptions();
     if (state.odds && state.odds.weekId) {
       subscribeToPicks(state.odds.weekId);
       subscribeToNotes(state.odds.weekId);
@@ -2236,6 +2357,24 @@
 </script>
 </head>
 <body>
+  <div class="poll-section">
+    <h2>Poker Night Poll ♠️</h2>
+    <div class="subhead">Pick your team, check every time you'd be down to play, and check +1 if you're bringing someone. One entry per team, and it can't be changed after you submit.</div>
+    <div class="odds-meta">Sun 20 = after the Panthers 1pm game · Sun 27 "church" = after church</div>
+    <div class="poll-scroll">
+      <table class="poll-table">
+        <thead id="poll-head"></thead>
+        <tbody id="poll-rows"></tbody>
+        <tbody>
+          <tr id="poll-new" class="poll-new"></tr>
+        </tbody>
+        <tfoot id="poll-foot"></tfoot>
+      </table>
+    </div>
+    <div class="poll-actions"><button id="poll-submit" class="submit-btn">Submit availability</button></div>
+    <div id="poll-status" class="row-error"></div>
+  </div>
+
   <div class="holdings-section">
     <h2>League Holdings</h2>
     <div id="holdings-meta" class="odds-meta">Loading holdings value…</div>
