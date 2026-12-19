@@ -734,12 +734,16 @@
   // Safety net applied to whatever odds data the page ends up with, regardless of what
   // produced it: drop any game outside odds.weekId's NFL week, and any game kicking off
   // before the earliest-kickoff cutoff (so an older odds.json can't bring either back).
+  // One-off: Saturday games are left off the parlay for this week only.
+  const NO_SATURDAY_WEEK = "week-of-2026-12-14";
+
   function keepOnlyWeekGames(odds) {
     if (!odds?.weekId || !Array.isArray(odds.games)) return odds;
     const monday = odds.weekId.replace("week-of-", "");
     return {
       ...odds,
-      games: odds.games.filter((g) => nflWeekMonday(g.commenceTime) === monday && !isTooEarlyGame(g.commenceTime)),
+      games: odds.games.filter((g) => nflWeekMonday(g.commenceTime) === monday && !isTooEarlyGame(g.commenceTime)
+        && !(odds.weekId === NO_SATURDAY_WEEK && ET_WEEKDAY_FMT.format(new Date(g.commenceTime)) === "Sat")),
     };
   }
 
@@ -1236,7 +1240,6 @@
 
   const POLL_ID = "poker-2026-12";
   const POLL_OPTIONS = [
-    { id: "sat19-afternoon", day: "Sat", date: "19", time: "aft", label: "Saturday 19th afternoon" },
     { id: "sun20-after-game", day: "Sun", date: "20", time: "post game", label: "Sunday 20th after Panthers (1pm game)" },
     { id: "sat26-midday", day: "Sat", date: "26", time: "mid day", label: "Saturday 26th mid day" },
     { id: "sat26-evening", day: "Sat", date: "26", time: "eve", label: "Saturday 26th evening" },
