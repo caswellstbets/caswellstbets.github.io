@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T08:38:36.533Z",
+  "updatedAt": "2026-12-20T15:08:28.996Z",
   "holdings": {
     "spcxShares": 10.328119,
     "btcAmount": 0.01919374,
@@ -7,11 +7,11 @@
   },
   "current": {
     "spcxPrice": 154,
-    "btcPrice": 46597,
+    "btcPrice": 46186,
     "spcxValue": 1590.5303259999998,
-    "btcValue": 894.37070278,
+    "btcValue": 886.4820756400001,
     "cashValue": 9.82,
-    "total": 2494.72102878
+    "total": 2486.83240164
   },
   "series": [
     {
